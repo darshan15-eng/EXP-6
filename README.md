@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** | R SARAN | **Reg. No.:** | 26004406 |
+| **Name:** | Darshan R | **Reg. No.:** | 26001389 |
 |---|---|---|---|
-| **Date:** | 30-11-2026 | **Batch / Section:** | 26ODJ135 |
+| **Date:** | 02-12-2026 | **Batch / Section:** | 26ODJ088 |
 
 ---
 
